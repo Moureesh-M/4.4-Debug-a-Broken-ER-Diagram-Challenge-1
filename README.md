@@ -35,8 +35,8 @@ Your team lead has asked you to **review the ER diagram and fix the design.**
 # 📂 Provided Resources
 
 The repository includes a **broken database schema and ER diagram**.
-docs/broken-erd.png
-schema/broken_schema.sql
+- docs/broken-erd.png
+- schema/broken_schema.sql
 
 # 🎯 Your Challenge
 
@@ -113,17 +113,17 @@ All learners must follow the **Fork → Work → Pull Request workflow**.
 ```bash
 git clone <your-fork-url>
 
-Create a branch
-
+# Create a branch
 git checkout -b erd-fix
 
-Add your files in the submission folder
+# Add your files in the submission folder
+git add .
 
-Push changes
+# Commit changes
+git commit -m "Fix ERD submission"
 
+# Push changes
 git push origin erd-fix
-
-Open a Pull Request
 
 ```
 
